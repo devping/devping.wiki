@@ -1,5 +1,4 @@
-![로고](https://avatars0.githubusercontent.com/u/8770427?v=3&s=400)
-
+![로고](http://125.209.195.206:8080/resources/images/logo-red-hat-black.png)
 Welcome to the devping wiki!
 
 1. Github 사용법 익히기
