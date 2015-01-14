@@ -1,4 +1,4 @@
-![테스트 이미지](https://github.com/kyungseop/android-tagview/blob/master/example/src/main/res/drawable-xhdpi/ic_launcher.png)
+![로고](https://avatars0.githubusercontent.com/u/8770427?v=3&s=400)
 
 Welcome to the devping wiki!
 
