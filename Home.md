@@ -1,3 +1,5 @@
+![테스트 이미지](https://github.com/kyungseop/android-tagview/blob/master/example/src/main/res/drawable-xhdpi/ic_launcher.png)
+
 Welcome to the devping wiki!
 
 1. Github 사용법 익히기
